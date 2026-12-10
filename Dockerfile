@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM ghcr.io/astral-sh/uv:0.13.13 AS uv-bin
+FROM ghcr.io/astral-sh/uv:0.13.14 AS uv-bin
 
 # --- Build Stage ---
 FROM ubuntu:rolling AS builder
