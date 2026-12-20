@@ -73,7 +73,7 @@ RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-reco
     libmiopen1 \
     librocm-smi64-7 \
     rocminfo \
-    && dpkg -r --force-depends libcurl4t64 \
+    && dpkg -r --force-depends libcurl4t64 linux-libc-dev \
     && rm -rf /var/lib/apt/lists/* \
     && rm -f /usr/bin/pebble \
     && mkdir -p /app/lib/rocm \
