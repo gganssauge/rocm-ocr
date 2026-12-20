@@ -7,7 +7,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV UV_PYTHON=3.12
 ENV UV_PYTHON_INSTALL_DIR=/opt/python
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     ca-certificates \
     curl \
     g++ \
@@ -60,7 +60,7 @@ ARG APP_VERSION="0.2.1"
 ENV DEBIAN_FRONTEND=noninteractive \
     APP_VERSION="${APP_VERSION}"
 
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     ca-certificates \
     g++ \
     hip-utils \

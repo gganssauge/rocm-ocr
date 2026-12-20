@@ -178,6 +178,7 @@ jobs:
         with:
           context: .
           load: true
+          pull: true
           build-args: |
             APP_VERSION=${{ github.ref_type == 'tag' && github.ref_name || '0.2.1' }}
           tags: |
